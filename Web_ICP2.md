@@ -1,7 +1,8 @@
 1. For the html portion of the programming most of it was already completed aside from the adding links to the images and embedding the video.
 Heres the code for both. I went with iframe as I could not get the video tag to work.
 
-Screenshot1 and 2
+![](https://github.com/EXC3ll3NTrhyTHM/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson2/Documentation/screenshot1.png)
+![](https://github.com/EXC3ll3NTrhyTHM/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson2/Documentation/screenshot2.png)
 
 Heres what the webpage looks like
 
