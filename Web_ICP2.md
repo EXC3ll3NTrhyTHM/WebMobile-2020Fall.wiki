@@ -2,6 +2,7 @@
 Heres the code for both. I went with iframe as I could not get the video tag to work.
 
 ![](https://github.com/EXC3ll3NTrhyTHM/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson2/Documentation/screenshot1.png)
+------
 ![](https://github.com/EXC3ll3NTrhyTHM/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson2/Documentation/screenshot2.png)
 
 Heres what the webpage looks like
