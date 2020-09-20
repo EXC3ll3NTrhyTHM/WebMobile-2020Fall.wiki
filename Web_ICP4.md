@@ -1,1 +1,16 @@
-Hover Image:
+1. For the hover image portion of the assignment I injected the image and div elements into the element with the id image using an assignment operator and calling innerhmtl on specified documents element. I undid this action by reassigning the original text the element. To get the text to display on top of the image I used a centered css class to modify its placement on the screen
+
+Heres the code
+image 1
+image 3
+
+Heres a screenshot of the web page
+image 2
+
+2. For the Github user search web page I made the call to the github api synchronously so that I could easily return the XMLHTTPResponse object. This was the hardest part to figure out how to do. Once I figured that out though I used the JQuery method of finding and modify the DOM elements to place the found stuff from github on the screen where it needed to go.
+
+Heres the js code:
+image 4
+
+Heres a screen of the web page:
+image 5
