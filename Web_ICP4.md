@@ -2,15 +2,15 @@
 
 Heres the code
 ![](https://github.com/EXC3ll3NTrhyTHM/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson4/ICP/Documentation/image1.png)
-image 3
+![](https://github.com/EXC3ll3NTrhyTHM/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson4/ICP/Documentation/image3.png)
 
 Heres a screenshot of the web page
-image 2
+![](https://github.com/EXC3ll3NTrhyTHM/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson4/ICP/Documentation/image2.png)
 
 2. For the Github user search web page I made the call to the github api synchronously so that I could easily return the XMLHTTPResponse object. This was the hardest part to figure out how to do. Once I figured that out though I used the JQuery method of finding and modify the DOM elements to place the found stuff from github on the screen where it needed to go.
 
 Heres the js code:
-image 4
+![](https://github.com/EXC3ll3NTrhyTHM/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson4/ICP/Documentation/image4.png)
 
 Heres a screen of the web page:
-image 5
+![](https://github.com/EXC3ll3NTrhyTHM/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson4/ICP/Documentation/image5.png)
