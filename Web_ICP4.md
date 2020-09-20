@@ -1,7 +1,7 @@
 1. For the hover image portion of the assignment I injected the image and div elements into the element with the id image using an assignment operator and calling innerhmtl on specified documents element. I undid this action by reassigning the original text the element. To get the text to display on top of the image I used a centered css class to modify its placement on the screen
 
 Heres the code
-image 1
+![](https://github.com/EXC3ll3NTrhyTHM/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson4/ICP/Documentation/image1.png)
 image 3
 
 Heres a screenshot of the web page
