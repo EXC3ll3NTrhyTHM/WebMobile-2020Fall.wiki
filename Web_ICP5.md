@@ -20,7 +20,10 @@ ss5
 Here is the web page(note that list item 9 is missing. It was deleted button the trash can button.):
 ss6
 
-3. The second requirement for the ICP was to create a countdown timer. Not much was specified about it except that we could make it apart of the To do list application. So I researched and found the ngx-countdown library, imported it and fiddled with its versioning and the version of angular.core in the package.json until I found a version that didn't conflict with the already defined dependencies of my project and that achieved my intended functionality. If I had created the project from scratch this would have probably been easier because I could have used the latest version of everything.
+3. The second requirement for the ICP was to create a countdown timer. Not much was specified about it except that we could make it apart of the To do list application. So I researched and found the ngx-countdown library, imported it and fiddled with its versioning and the version of angular.core in the package.json until I found a version that didn't conflict with the already defined dependencies of my project and that achieved my intended functionality. If I had created the project from scratch this would have probably been easier because I could have used the latest version of everything. I plan on possibly adding the functionality of the list items disappearing at the end of the countdown.
 
 Here is the html:
 ss7
+
+Heres the webpage:
+ss8
