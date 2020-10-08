@@ -15,7 +15,7 @@ sc4
 Here is the `book.js` routes for update book:
 sc5 
 
-Here is the html for the book-edit component:
+Here is the html for the book-edit component. It is copied from the html of book-create:
 sc6
 
 Here is the webpage with the book-edit component open:
