@@ -22,4 +22,5 @@ Here is the webpage with the book-edit component open:
 sc7
 sc8
 
-Here is the console log of the successful `PUT` call
+Here is the console log of the successful `PUT` call: 
+sc9
