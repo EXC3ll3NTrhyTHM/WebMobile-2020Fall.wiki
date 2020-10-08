@@ -12,7 +12,7 @@ sc4
 
 2. Next I tried to implement the update functionality. For this part I updated the `book.js` route with the code I thought would work however I'm facing a similar issue as above where there is a successful `PUT` call but it creates a new document with the details instead of updating the original.
 
-Here is the `book.js` routes:
+Here is the `book.js` routes for update book:
 sc5 
 
 Here is the html for the book-edit component:
