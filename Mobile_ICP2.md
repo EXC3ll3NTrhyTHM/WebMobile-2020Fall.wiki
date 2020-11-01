@@ -16,7 +16,7 @@ Then I added two text fields and a button to the activity_summary view that I ge
 Here is the layout for activity_summary:
 sc6
 
-Finally I created an Intent within the sendEmail method in the MainActivity class which is set to the ACTION_SENDTO intent action because I believe this one, and not the ACTION_SEND, would allow the receiving email address to be populated as well as any forwards or copies. The problem is that this has more boiler plate and involves Uri encoding. The Order button in activity_main has its onClick attribute mapped to this method. For the goToOrder button in activity_summary I just copied and pasted this method in that class, made the variable storing the summary message from the intent scoped to the whole class and mapped its onClick attribute to the new method.
+Finally I created an Intent within the sendEmail method in the MainActivity class which is set to the ACTION_SENDTO intent action because I believe this one, and not the ACTION_SEND, would allow the receiving email address to be populated as well as any forwards or copies. However this intent action has more boiler plate and involves Uri encoding. The Order button in activity_main has its onClick attribute mapped to this method. For the goToOrder button in activity_summary I just copied and pasted this method in that class, made the variable storing the summary message from the intent scoped to the whole class and mapped its onClick attribute to the new method.
 
 Heres the sendEmail method for both classes:
 sc7, sc8
