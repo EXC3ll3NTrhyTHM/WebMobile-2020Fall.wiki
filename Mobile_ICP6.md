@@ -1,6 +1,7 @@
 I began this ICP with making the TTS engine repeat back whatever I had said to it so I could figure out how get it speak after I had finished speaking. This required constructing a new `TextToSpeech` object, which I added to the code.
 
 Here is that object construction:
+
 ![](https://github.com/EXC3ll3NTrhyTHM/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson6/Documentation/sc1.png)
 
 Once I could get it to say what I said back I created a `switch` statement inside the `onActivityResult` method so that it would react differently to different things I said as required by the assignment.
